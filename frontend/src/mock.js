@@ -106,4 +106,4 @@ export const socialLinks = [
   { platform: 'Email', url: 'mailto:contact@bielzito.com', icon: 'Mail' }
 ];
 
-export const logoVideoUrl = 'https://customer-assets.emergentagent.com/job_visual-portfolio-151/artifacts/bz21jjz0_LOGO%20CHROMA.mp4';
+export const logoVideoUrl = '/assets/logo.mp4';
