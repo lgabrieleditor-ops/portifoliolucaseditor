@@ -106,10 +106,8 @@ export const clients = [
 ];
 
 export const socialLinks = [
-  { platform: 'YouTube', url: 'https://youtube.com', icon: 'Youtube' },
-  { platform: 'Instagram', url: 'https://instagram.com', icon: 'Instagram' },
-  { platform: 'LinkedIn', url: 'https://linkedin.com', icon: 'Linkedin' },
-  { platform: 'Email', url: 'mailto:contact@bielzito.com', icon: 'Mail' }
+  { platform: 'Instagram', url: 'https://www.instagram.com/bielzitosantos_/', icon: 'Instagram' },
+  { platform: 'Email', url: 'mailto:contato.lucasgabriel@outlook.com.br', icon: 'Mail' }
 ];
 
 export const logoVideoUrl = '/assets/logo.mp4';
