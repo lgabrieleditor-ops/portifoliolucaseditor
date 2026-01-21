@@ -1,12 +1,10 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { socialLinks } from '../mock';
-import { Youtube, Instagram, Linkedin, Mail } from 'lucide-react';
+import { Instagram, Mail } from 'lucide-react';
 
 const iconMap = {
-  Youtube: Youtube,
   Instagram: Instagram,
-  Linkedin: Linkedin,
   Mail: Mail
 };
 
