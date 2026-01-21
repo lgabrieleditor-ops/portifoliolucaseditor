@@ -98,7 +98,6 @@ const LogoReveal = () => {
           muted
           loop
           playsInline
-          crossOrigin="anonymous"
         >
           <source src={logoVideoUrl} type="video/mp4" />
         </video>
