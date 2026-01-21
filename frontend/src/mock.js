@@ -58,37 +58,43 @@ export const translations = {
 export const portfolioVideos = [
   {
     id: 1,
-    title: 'Commercial Project',
-    titlePt: 'Projeto Comercial',
-    youtubeId: 'dQw4w9WgXcQ', // Replace with actual YouTube video IDs
-    description: 'High-impact commercial video editing',
-    descriptionPt: 'Edição de vídeo comercial de alto impacto'
+    title: 'Video Project 1',
+    titlePt: 'Projeto de Vídeo 1',
+    youtubeId: 'VIDEO_ID_1', // Replace with your YouTube video ID from @Gabasa3 channel
+    description: 'Professional video editing',
+    descriptionPt: 'Edição de vídeo profissional'
   },
   {
     id: 2,
-    title: 'Music Video',
-    titlePt: 'Videoclipe',
-    youtubeId: 'dQw4w9WgXcQ',
-    description: 'Creative storytelling through music',
-    descriptionPt: 'Narrativa criativa através da música'
+    title: 'Video Project 2',
+    titlePt: 'Projeto de Vídeo 2',
+    youtubeId: 'VIDEO_ID_2', // Replace with your YouTube video ID
+    description: 'Creative video production',
+    descriptionPt: 'Produção de vídeo criativa'
   },
   {
     id: 3,
-    title: 'Documentary',
-    titlePt: 'Documentário',
-    youtubeId: 'dQw4w9WgXcQ',
-    description: 'Compelling narrative editing',
-    descriptionPt: 'Edição narrativa convincente'
+    title: 'Video Project 3',
+    titlePt: 'Projeto de Vídeo 3',
+    youtubeId: 'VIDEO_ID_3', // Replace with your YouTube video ID
+    description: 'High quality editing',
+    descriptionPt: 'Edição de alta qualidade'
   },
   {
     id: 4,
-    title: 'Social Media Content',
-    titlePt: 'Conteúdo para Redes Sociais',
-    youtubeId: 'dQw4w9WgXcQ',
-    description: 'Fast-paced, engaging content',
-    descriptionPt: 'Conteúdo dinâmico e envolvente'
+    title: 'Video Project 4',
+    titlePt: 'Projeto de Vídeo 4',
+    youtubeId: 'VIDEO_ID_4', // Replace with your YouTube video ID
+    description: 'Dynamic content creation',
+    descriptionPt: 'Criação de conteúdo dinâmico'
   }
 ];
+
+// To get your video IDs from YouTube:
+// 1. Go to https://www.youtube.com/@Gabasa3/videos
+// 2. Click on a video
+// 3. The URL will be like: https://www.youtube.com/watch?v=XXXXXXXXXXX
+// 4. Copy the XXXXXXXXXXX part (that's your video ID)
 
 export const clients = [
   { id: 1, name: 'Client Name 1', logo: null },
