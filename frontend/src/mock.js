@@ -8,7 +8,7 @@ export const translations = {
       contact: 'Contact'
     },
     hero: {
-      title: 'Video Editor',
+      title: 'Bielzito',
       subtitle: 'Transforming ideas into visual stories',
       qualities: ['High Quality', 'Agility', 'Sound Editing'],
       scrollText: 'Scroll to explore'
@@ -34,7 +34,7 @@ export const translations = {
       contact: 'Contato'
     },
     hero: {
-      title: 'Editor de Vídeo',
+      title: 'Bielzito',
       subtitle: 'Transformando ideias em histórias visuais',
       qualities: ['Alta Qualidade', 'Agilidade', 'Edição de Som'],
       scrollText: 'Role para explorar'
@@ -60,7 +60,7 @@ export const portfolioVideos = [
     id: 1,
     title: 'Video Project 1',
     titlePt: 'Projeto de Vídeo 1',
-    youtubeId: 'VIDEO_ID_1', // Replace with your YouTube video ID from @Gabasa3 channel
+    youtubeId: 'H5jGbC3eGeo', // Replace with your YouTube video ID from @Gabasa3 channel
     description: 'Professional video editing',
     descriptionPt: 'Edição de vídeo profissional'
   },
@@ -68,7 +68,7 @@ export const portfolioVideos = [
     id: 2,
     title: 'Video Project 2',
     titlePt: 'Projeto de Vídeo 2',
-    youtubeId: 'VIDEO_ID_2', // Replace with your YouTube video ID
+    youtubeId: 'HrtskbbtU2g', // Replace with your YouTube video ID
     description: 'Creative video production',
     descriptionPt: 'Produção de vídeo criativa'
   },
@@ -76,7 +76,7 @@ export const portfolioVideos = [
     id: 3,
     title: 'Video Project 3',
     titlePt: 'Projeto de Vídeo 3',
-    youtubeId: 'VIDEO_ID_3', // Replace with your YouTube video ID
+    youtubeId: 'YTtkid-7iMw', // Replace with your YouTube video ID
     description: 'High quality editing',
     descriptionPt: 'Edição de alta qualidade'
   },
@@ -84,7 +84,7 @@ export const portfolioVideos = [
     id: 4,
     title: 'Video Project 4',
     titlePt: 'Projeto de Vídeo 4',
-    youtubeId: 'VIDEO_ID_4', // Replace with your YouTube video ID
+    youtubeId: 'SgBts3J6Kes', // Replace with your YouTube video ID
     description: 'Dynamic content creation',
     descriptionPt: 'Criação de conteúdo dinâmico'
   }
